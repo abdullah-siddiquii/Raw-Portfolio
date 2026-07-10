@@ -5,7 +5,7 @@
 // ─────────────────────────────────────────────────────────────
 
 export const profile = {
-  name: "Alex Rivera",
+  name: "M.Ali Rana",
   role: "Full-Stack Software Developer",
   tagline:
     "I build fast, accessible, and thoughtfully-engineered products — from database to pixel.",
